@@ -15,4 +15,11 @@ print (bool('33'))
 
 
 nome_completo = "Elton Barreto"
-print (nome_completo)
+idade = 37
+maior_de_idade = idade >= 18 
+print ('Nome', nome_completo, 'Idade', idade )
+print ('Essa pessoa é maior de idade', maior_de_idade)
+
+
+
+
